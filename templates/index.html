@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khate Raho — Pune Street Food Recommender</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.min.css">
+    <style>
+        body { background: #f8f8f8; }
+        .container { max-width: 600px; margin: 40px auto; background: #fff; padding: 2em; border-radius: 8px; box-shadow: 0 2px 8px #ccc; }
+        #chat { min-height: 300px; margin-bottom: 1em; }
+        .user { color: #222; font-weight: bold; }
+        .bot { color: #0077cc; }
+        .recommendation { background: #f0f7ff; border-radius: 6px; padding: 1em; margin-bottom: 1em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Khate Raho 🍽️</h2>
+        <div id="chat"></div>
+        <form id="chatForm">
+            <input type="text" id="query" placeholder="Ask for street food in Pune/PCMC..." required style="width:80%">
+            <button type="submit">Recommend</button>
+        </form>
+    </div>
+    <script src="/static/chat.js"></script>
+</body>
+</html>
